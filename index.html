@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form || HTML5</title>
+</head>
+
+<body>
+    <form>
+        <label for="name">First Name:</label>
+        <input type="text" id="firstName" name="firstName" required> <br> <br>
+        <label for="name">Last Name:</label>
+        <input type="text" id="lastName" name="lastName" required> <br><br>
+
+        <label for="dob">Date of Birth:</label>
+        <select name="dob" id="day">
+            <option value="day">Day</option>
+            <option value="01">01</option>
+            <option value="02">02</option>
+            <option value="03">03</option>
+            <option value="04">04</option>
+        </select>
+        <select name="dob" id="months">
+            <option value="months">Months</option>
+            <option value="01">January</option>
+            <option value="02">February</option>
+            <option value="03">March</option>
+            <option value="04">April</option>
+            <option value="05">May</option>
+            <option value="06">June</option>
+            <option value="07">July</option>
+            <option value="08">August</option>
+            <option value="09">September</option>
+            <option value="10">October</option>
+            <option value="11">November</option>
+            <option value="12">December</option>
+        </select>
+        <select name="dob" id="year">
+            <option value="year">Year</option>
+            <option value="01">2020</option>
+            <option value="02">2021</option>
+            <option value="03">2022</option>
+            <option value="04">2023</option>
+        </select> <br><br>
+
+        <label for="email">Email ID:</label>
+        <input type="email" id="email" name="email" required> <br><br>
+
+        <label for="phone">Phone Number:</label>    
+        <input type="tel" id="phone" name="phone" required> <br><br>
+
+        <label for="gender">Gender</label>
+        <input type="radio" name="gender" value=""> Male
+        <input type="radio" name="gender" value=""> Female <br><br>
+
+        <label for="address">Address:</label>
+        <textarea name="address" id="address" cols="30" rows="10" required></textarea> <br><br>
+
+        <label for="city">City:</label>
+        <input type="text" id="city" name="city" required> <br><br>
+
+        <label for="postcode">Postcode:</label>
+        <input type="text" id="postcode" name="postcode" required> <br><br>
+
+        <label for="country">Country:</label>
+        <select name="country" id="country">
+            <option value="country">== Select Country ==</option>
+            <option value="india">Bangladesh</option>
+            <option value="usa">USA</option>
+            <option value="uk">UK</option>
+            <option value="canada">Canada</option>
+            <option value="nepal">Nepal</option>
+        </select> <br><br>
+
+        <label for="hobby">Hobbies:</label>
+        <input type="text" id="hobby" name="hobby" placeholder="Hobbies (comma separated)" required> <br><br>
+
+        <label for="education">Education:</label>
+        <select name="education" id="education">
+            <option value="education">== Select Education ==</option>
+            <option value="ssc">SSC</option>
+            <option value="hsc">HSC</option>
+            <option value="bachelor">Bachelor's</option>
+            <option value="master">Master's</option>
+        </select> <br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+    </form>
+</body>
+
+</html>
